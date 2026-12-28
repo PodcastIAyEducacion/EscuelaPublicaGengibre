@@ -972,7 +972,7 @@ function build(type,color,seed,st,it){
     sticker(g,['REVISAR EL','BILINGÜISMO'],color,0.66,0.36);
   } else if(type==='capitalidad'){
     m=put(new T.CylinderGeometry(0.3,0.3,0.05,40),M.gold,0,0,0.025); m.rotation.x=HP;
-    put(new T.CircleGeometry(0.25,40),textTex(['COMPLEMENTO','DE','CAPITALIDAD'],'#ffffff','#00923f',512,512),0,0,0.052);
+    put(new T.CircleGeometry(0.25,40),M.snow,0,0,0.051); put(new T.PlaneGeometry(0.4,0.26),textTex(['COMPLEMENTO','DE','CAPITALIDAD'],'#ffffff','#00923f',512,333),0,0,0.053);
   } else if(type==='pancarta'){
     var pc=candy('button',color==='#ffffff'?'#00923f':color);
     put(rbox(1.04,0.36,0.025,0.01),M.snow,0,0,0.0125);
